@@ -1,0 +1,35 @@
+¬¬¬           EXPENSE SPLITTER APPLICATION
+        		                     SOFTWARE  DESIGN  DEVELOPMENT 
+
+General Description
+The Expense Splitter App is designed to simplify the process of managing and splitting shared expenses among individuals. Whether for roommates, friends traveling together, or teams collaborating on events, this application allows users to form groups, log shared expenses, divide costs fairly, and track settlements transparently. The system automates balance calculations and provides a seamless user experience for managing multi-user financial interactions.
+________________________________________
+Tech Stack
+Frontend  -  ReactJS
+Backend – Springboot
+Styling – Bootstrap/css
+State Management – Axios/Fetch API
+Version Control – Git + GitHub
+________________________________________
+System Overview
+Architecture
+•	Frontend: ReactJS using Axios for API interaction
+•	Backend: Spring Boot with layered architecture
+________________________________________
+Design Diagram
+UseCase Diagram
+
+Class Diagram
+
+
+Sequential Diagram
+
+
+
+ER Diagram
+
+
+
+Conclusion
+The Expense Splitter App simplifies group expense management by allowing users to create groups, add shared expenses, and track settlements efficiently. Built using Spring Boot and ReactJS, the application follows a clean and maintainable architecture. This SRS outlines the core requirements and design decisions for a functional and scalable college-level project, serving as a solid foundation for future enhancements.
+
