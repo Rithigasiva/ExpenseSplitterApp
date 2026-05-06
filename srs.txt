@@ -1,0 +1,76 @@
+           EXPENSE SPLITTER APPLICATION
+        		                SOFTWARE  REQUIREMENT  SPECIFICATIONS
+
+General Description
+The Expense Splitter App is designed to simplify the process of managing and splitting shared expenses among individuals. Whether for roommates, friends traveling together, or teams collaborating on events, this application allows users to form groups, log shared expenses, divide costs fairly, and track settlements transparently. The system automates balance calculations and provides a seamless user experience for managing multi-user financial interactions.
+________________________________________
+Functional Requirements
+1. User Management
+•	Registration and login with email/password 
+•	User profile: update name, email
+•	Role: Registered user
+2. Group Management
+•	Create a group with a unique name
+•	Add/remove members
+•	View list of joined groups
+•	View group members
+3. Expense Management
+•	Add an expense (title, amount, payer, participants, date)
+•	Split amount equally among participants 
+•	Edit/delete expenses (owner only)
+•	View all expenses in a group
+4. Balance and Settlement Management
+•	Calculate real-time balance per member (who owes whom)
+•	Display summarized and detailed views
+•	Record a “Settle Up” transaction
+•	View transaction history
+
+5. Notification & Feedback
+•	Toast/alert notifications on adding expense or settling
+•	Optional email notification for expense update________________________________________
+Non-Functional Requirements
+Performance:
+The system is optimized to support users with API response times under 2–3 seconds.
+ Scalability:
+The backend can handle groups and can be scaled in the future.
+ Usability:
+The interface is responsive and user-friendly, built using ReactJS. Users can perform key actions easily.
+ Portability:
+The frontend is fully responsive and works on both desktop and mobile browsers.
+________________________________________
+System Overview
+Architecture
+•	Frontend: ReactJS using Axios for API interaction
+•	Backend: Spring Boot with layered architecture
+
+Key Components
+•	Authentication Module: Handles secure login
+•	Group Module: Manages group creation and membership
+•	Expense Module: Manages expenses, splits, and calculations
+•	Settlement Module: Records and tracks repayments
+•	Balance Module: Computes who owes whom.
+UseCase Diagram
+
+
+Design Constraints
+•	Backend Framework:
+The backend is built using Spring Boot with a layered structure: Controller → Service → Repository.
+•	Frontend Framework:
+The frontend is developed using ReactJS as a Single Page Application (SPA) with reusable components.
+•	Communication:
+Data is exchanged between frontend and backend using RESTful APIs over HTTP (JSON format).
+•	Expense Splitting Logic:
+Only equal splitting of expenses is supported. 
+
+Conclusion
+The Expense Splitter App simplifies group expense management by allowing users to create groups, add shared expenses, and track settlements efficiently. Built using Spring Boot and ReactJS, the application follows a clean and maintainable architecture. This SRS outlines the core requirements and design decisions for a functional and scalable college-level project, serving as a solid foundation for future enhancements.
+		
+
+	
+			
+			
+			
+			
+			
+
+
